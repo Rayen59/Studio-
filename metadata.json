@@ -1,0 +1,8 @@
+{
+  "name": "MK Olympiades · Studio Vidéo",
+  "description": "Studio académique de montage automatique pour MK Olympiades : entrée animée professionnelle, crédits présentateur, photos de coopération obligatoires et branding MK permanent en haute qualité.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
